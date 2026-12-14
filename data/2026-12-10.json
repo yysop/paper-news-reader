@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:45:14.294679+09:00",
+  "generated_at": "2026-12-14T19:08:41.095157+09:00",
   "papers": [
     {
       "id": "donga",
@@ -823,6 +823,30 @@
             {
               "title": "[company&]#lgsmileproject… LG, 광화문광장을 미소로 가득 채운다",
               "url": "https://www.donga.com/news/article/all/20261209/135142602/1",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "G20",
+          "label": "G20",
+          "edition": "G",
+          "number": 20,
+          "section": "정상회의",
+          "articles": [
+            {
+              "title": "무속신앙",
+              "url": "https://www.donga.com/news/search?query=%EB%AC%B4%EC%86%8D%EC%8B%A0%EC%95%99",
+              "summary": ""
+            },
+            {
+              "title": "병적 거짓말",
+              "url": "https://www.donga.com/news/search?query=%EB%B3%91%EC%A0%81+%EA%B1%B0%EC%A7%93%EB%A7%90",
+              "summary": ""
+            },
+            {
+              "title": "흉기난동",
+              "url": "https://www.donga.com/news/search?query=%ED%9D%89%EA%B8%B0%EB%82%9C%EB%8F%99",
               "summary": ""
             }
           ]
@@ -2034,7 +2058,7 @@
               "summary": ""
             },
             {
-              "title": "1 면 컨슈머저널",
+              "title": "1 면 컨저널",
               "url": "javascript:",
               "summary": ""
             },

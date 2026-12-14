@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:45:16.528573+09:00",
+  "generated_at": "2026-12-14T19:08:43.434973+09:00",
   "papers": [
     {
       "id": "donga",
@@ -971,6 +971,30 @@
             {
               "title": "1일치 결제하기",
               "url": "https://www.donga.com",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "G20",
+          "label": "G20",
+          "edition": "G",
+          "number": 20,
+          "section": "정상회의",
+          "articles": [
+            {
+              "title": "무속신앙",
+              "url": "https://www.donga.com/news/search?query=%EB%AC%B4%EC%86%8D%EC%8B%A0%EC%95%99",
+              "summary": ""
+            },
+            {
+              "title": "병적 거짓말",
+              "url": "https://www.donga.com/news/search?query=%EB%B3%91%EC%A0%81+%EA%B1%B0%EC%A7%93%EB%A7%90",
+              "summary": ""
+            },
+            {
+              "title": "흉기난동",
+              "url": "https://www.donga.com/news/search?query=%ED%9D%89%EA%B8%B0%EB%82%9C%EB%8F%99",
               "summary": ""
             }
           ]

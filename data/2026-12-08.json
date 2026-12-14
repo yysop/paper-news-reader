@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:45:18.475857+09:00",
+  "generated_at": "2026-12-14T19:08:45.720136+09:00",
   "papers": [
     {
       "id": "donga",
@@ -885,6 +885,30 @@
           ]
         },
         {
+          "key": "G20",
+          "label": "G20",
+          "edition": "G",
+          "number": 20,
+          "section": "정상회의",
+          "articles": [
+            {
+              "title": "무속신앙",
+              "url": "https://www.donga.com/news/search?query=%EB%AC%B4%EC%86%8D%EC%8B%A0%EC%95%99",
+              "summary": ""
+            },
+            {
+              "title": "병적 거짓말",
+              "url": "https://www.donga.com/news/search?query=%EB%B3%91%EC%A0%81+%EA%B1%B0%EC%A7%93%EB%A7%90",
+              "summary": ""
+            },
+            {
+              "title": "흉기난동",
+              "url": "https://www.donga.com/news/search?query=%ED%9D%89%EA%B8%B0%EB%82%9C%EB%8F%99",
+              "summary": ""
+            }
+          ]
+        },
+        {
           "key": "K2",
           "label": "K2",
           "edition": "K",
@@ -1614,8 +1638,8 @@
           "section": "[충무로에서] 성장률 4% 청신호 켜졌지만 가계·내수 살려야만 현실로",
           "articles": [
             {
-              "title": "[정혁훈의 아그리젠토] 인공지능이 돌보는 중국 '돼지 아파트' 12개동서 120만마리 사육 첨단 탈취설비에 냄새 없고 생산성 한국보다 47% 높아 양돈 설비 수출 곧 추진할듯 韓축산업계 대응 방안 숙제",
-              "url": "https://www.mk.co.kr/news/journalist/12228024",
+              "title": "[정혁훈의 아그리젠토] 인공지능이 돌보는 중국 '돼지 아파트' 정혁훈 기자 12개동서 120만마리 사육 첨단 탈취설비에 냄새 없고 생산성 한국보다 47% 높아 양돈 설비 수출 곧 추진할듯 韓축산업계 대응 방안 숙제",
+              "url": "https://www.mk.co.kr/news/columnists/12228024",
               "summary": ""
             },
             {
