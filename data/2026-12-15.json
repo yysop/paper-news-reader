@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:56:28.076625+09:00",
+  "generated_at": "2026-12-17T11:42:57.589731+09:00",
   "papers": [
     {
       "id": "donga",
@@ -934,30 +934,6 @@
             {
               "title": "1일치 결제하기",
               "url": "https://www.donga.com",
-              "summary": ""
-            }
-          ]
-        },
-        {
-          "key": "G20",
-          "label": "G20",
-          "edition": "G",
-          "number": 20,
-          "section": "정상회의",
-          "articles": [
-            {
-              "title": "구조적 다수",
-              "url": "https://www.donga.com/news/search?query=%EA%B5%AC%EC%A1%B0%EC%A0%81+%EB%8B%A4%EC%88%98",
-              "summary": ""
-            },
-            {
-              "title": "헌법재판소",
-              "url": "https://www.donga.com/news/search?query=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C",
-              "summary": ""
-            },
-            {
-              "title": "서울 아파트",
-              "url": "https://www.donga.com/news/search?query=%EC%84%9C%EC%9A%B8+%EC%95%84%ED%8C%8C%ED%8A%B8",
               "summary": ""
             }
           ]

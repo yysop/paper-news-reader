@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:56:39.741470+09:00",
+  "generated_at": "2026-12-17T11:43:10.812594+09:00",
   "papers": [
     {
       "id": "donga",
@@ -880,30 +880,6 @@
             {
               "title": "22대 드론이 하나의 팀처럼… 독자 기술로 ‘군집비행’ 성공",
               "url": "https://www.donga.com/news/article/all/20261207/135145780/2",
-              "summary": ""
-            }
-          ]
-        },
-        {
-          "key": "G20",
-          "label": "G20",
-          "edition": "G",
-          "number": 20,
-          "section": "정상회의",
-          "articles": [
-            {
-              "title": "구조적 다수",
-              "url": "https://www.donga.com/news/search?query=%EA%B5%AC%EC%A1%B0%EC%A0%81+%EB%8B%A4%EC%88%98",
-              "summary": ""
-            },
-            {
-              "title": "헌법재판소",
-              "url": "https://www.donga.com/news/search?query=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C",
-              "summary": ""
-            },
-            {
-              "title": "서울 아파트",
-              "url": "https://www.donga.com/news/search?query=%EC%84%9C%EC%9A%B8+%EC%95%84%ED%8C%8C%ED%8A%B8",
               "summary": ""
             }
           ]
