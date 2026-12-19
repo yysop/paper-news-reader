@@ -1,0 +1,1256 @@
+{
+  "generated_at": "2026-12-19T10:32:36.573641+09:00",
+  "papers": [
+    {
+      "id": "donga",
+      "name": "동아일보",
+      "date": "2026-12-19",
+      "status": "자동 수집 완료",
+      "source": "https://www.donga.com/news/Pdf?ymd=20261219",
+      "pages": [
+        {
+          "key": "A1",
+          "label": "A1",
+          "edition": "A",
+          "number": 1,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
+              "url": "https://www.donga.com/news/article/all/20261219/135229048/2",
+              "summary": ""
+            },
+            {
+              "title": "터만 남은 익산 미륵사지 목탑… 3D 기술로 눈앞에서 만난다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227840/2",
+              "summary": ""
+            },
+            {
+              "title": "李 지지율 31% 취임후 최저… 1주새 4%P 떨어져",
+              "url": "https://www.donga.com/news/article/all/20261218/135229042/2",
+              "summary": ""
+            },
+            {
+              "title": "美공화도 거부권에 반기… 트럼프 레임덕 가속 조짐",
+              "url": "https://www.donga.com/news/article/all/20261219/135229046/2",
+              "summary": ""
+            },
+            {
+              "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228866/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A2",
+          "label": "A2",
+          "edition": "A",
+          "number": 2,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "美공화도 거부권에 반기… 트럼프 레임덕 가속 조짐",
+              "url": "https://www.donga.com/news/article/all/20261219/135229046/2",
+              "summary": ""
+            },
+            {
+              "title": "궁지 몰린 러트닉의 뒤통수…“베선트가 메가스피드 제재 미뤘다”",
+              "url": "https://www.donga.com/news/article/all/20261218/135225072/1",
+              "summary": ""
+            },
+            {
+              "title": "日, ‘안보 3대 문서’ 의결… 핵잠 도입 검토 공식화",
+              "url": "https://www.donga.com/news/article/all/20261218/135229038/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A3",
+          "label": "A3",
+          "edition": "A",
+          "number": 3,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
+              "url": "https://www.donga.com/news/article/all/20261218/135229060/2",
+              "summary": ""
+            },
+            {
+              "title": "與시의원, 고려대 총회에 “고무신-막걸리 선거” 논란",
+              "url": "https://www.donga.com/news/article/all/20261218/135229058/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A4",
+          "label": "A4",
+          "edition": "A",
+          "number": 4,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "“탄핵 기각땐 어떤 책임지나” 세번 물은 대학생들, 대답 흐린 與",
+              "url": "https://www.donga.com/news/article/all/20261218/135228988/2",
+              "summary": ""
+            },
+            {
+              "title": "曺측 “헌재 답변서, 탄핵소추권 남용 초점 맞춰 작성”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228986/2",
+              "summary": ""
+            },
+            {
+              "title": "장동혁, ‘한동훈 당게’ 관련 “동일IP, 가족외 3개 계정 더 있어”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228990/2",
+              "summary": ""
+            },
+            {
+              "title": "서울역 회의 연 국힘 지도부 “李 침묵 비겁”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228984/2",
+              "summary": ""
+            },
+            {
+              "title": "국내 최대 여성단체 “曺탄핵 반대” 헌재 앞 회견",
+              "url": "https://www.donga.com/news/article/all/20261218/135228992/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A5",
+          "label": "A5",
+          "edition": "A",
+          "number": 5,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "민주 지지율 32% 국힘 33%, 李정부 출범후 오차범위내 첫 역전",
+              "url": "https://www.donga.com/news/article/all/20261218/135228814/2",
+              "summary": ""
+            },
+            {
+              "title": "박지원, 김민석 면전서 “이렇게 죽 쑤는데 예산 자랑만” 직격",
+              "url": "https://www.donga.com/news/article/all/20261218/135228816/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A6",
+          "label": "A6",
+          "edition": "A",
+          "number": 6,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228866/2",
+              "summary": ""
+            },
+            {
+              "title": "[단독]美 “전작권, 조건 충족돼야 전환”… 韓 “시기 이견 없다”와 온도차",
+              "url": "https://www.donga.com/news/article/all/20261218/135228861/2",
+              "summary": ""
+            },
+            {
+              "title": "정부, 대미투자 1호에 76억달러 더 보낸다",
+              "url": "https://www.donga.com/news/article/all/20261218/135228863/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A8",
+          "label": "A8",
+          "edition": "A",
+          "number": 8,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
+              "url": "https://www.donga.com/news/article/all/20261218/135228737/2",
+              "summary": ""
+            },
+            {
+              "title": "평택 ‘선반붕괴’ 창고 고립… 작업자 2명 숨진 채 발견",
+              "url": "https://www.donga.com/news/article/all/20261218/135228734/2",
+              "summary": ""
+            },
+            {
+              "title": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
+              "url": "https://www.donga.com/news/article/all/20261218/135228732/2",
+              "summary": ""
+            },
+            {
+              "title": "서울광장 스케이트장 개장… 내년 2월 9일까지 운영",
+              "url": "https://www.donga.com/news/article/all/20261218/135228728/2",
+              "summary": ""
+            },
+            {
+              "title": "“AI커닝 방지 기술, 내년 수능 모의평가때 적용”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228730/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A10",
+          "label": "A10",
+          "edition": "A",
+          "number": 10,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "드론 날리고 반려견과 산책하고… 경유지였던 휴게소 목적지 됐다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227880/2",
+              "summary": ""
+            },
+            {
+              "title": "美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227875/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A12",
+          "label": "A12",
+          "edition": "A",
+          "number": 12,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "터만 남은 익산 미륵사지 목탑… 3D 기술로 눈앞에서 만난다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227840/2",
+              "summary": ""
+            },
+            {
+              "title": "불탔던 노트르담 대성당, 부서진 로마 벽화도 3D로 새숨결",
+              "url": "https://www.donga.com/news/article/all/20261218/135227832/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A14",
+          "label": "A14",
+          "edition": "A",
+          "number": 14,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "프로농구 가스公 시즌은 이주영 전과 후로 나뉜다",
+              "url": "https://www.donga.com/news/article/all/20261219/135228692/2",
+              "summary": ""
+            },
+            {
+              "title": "“내년에도 내 나이대 세계 신기록 목표”",
+              "url": "https://www.donga.com/news/article/all/20261219/135228682/2",
+              "summary": ""
+            },
+            {
+              "title": "“내가 먼저 잡았다”",
+              "url": "https://www.donga.com/news/article/all/20261219/135228690/2",
+              "summary": ""
+            },
+            {
+              "title": "[스포츠 단신]정수빈, 두산과 4년 최대 44억 FA계약",
+              "url": "https://www.donga.com/news/article/all/20261219/135228686/2",
+              "summary": ""
+            },
+            {
+              "title": "모레노 “내가 이끄는 韓 대표팀 주장은 손흥민”",
+              "url": "https://www.donga.com/news/article/all/20261219/135228688/2",
+              "summary": ""
+            },
+            {
+              "title": "[스포츠 단신]伊 알파인스키 파리스, 월드컵 男최고령 챔프에",
+              "url": "https://www.donga.com/news/article/all/20261219/135228684/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A16",
+          "label": "A16",
+          "edition": "A",
+          "number": 16,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[책의 향기]‘동의’ 후 ‘결제’에도 조작이 숨어 있다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227901/2",
+              "summary": ""
+            },
+            {
+              "title": "[그림책 한조각]기울어졌어!",
+              "url": "https://www.donga.com/news/article/all/20261218/135227898/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]펜 대신 총을 든 우크라이나 작가",
+              "url": "https://www.donga.com/news/article/all/20261218/135227896/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]감염병, 동물은 가해자인가 피해자인가",
+              "url": "https://www.donga.com/news/article/all/20261218/135227892/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]인류 절반의 언어, 흑해 연안서 시작됐다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227887/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A17",
+          "label": "A17",
+          "edition": "A",
+          "number": 17,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[책의 향기/밑줄 긋기]나는 왜 오늘도 피아노 앞에 앉을까",
+              "url": "https://www.donga.com/news/article/all/20261218/135227886/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]SNS 달군 ‘천연 위고비’… 출처는 알고 드십니까",
+              "url": "https://www.donga.com/news/article/all/20261218/135227912/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]외국인보호소에 4년 넘게 구금… 보호인가 감금인가",
+              "url": "https://www.donga.com/news/article/all/20261218/135227918/2",
+              "summary": ""
+            },
+            {
+              "title": "[어린이 책]내가 만든 눈사람 잘 살아 있었구나",
+              "url": "https://www.donga.com/news/article/all/20261218/135227910/2",
+              "summary": ""
+            },
+            {
+              "title": "[새로 나왔어요]마술사 수업 外",
+              "url": "https://www.donga.com/news/article/all/20261218/135227908/2",
+              "summary": ""
+            },
+            {
+              "title": "[책의 향기]AI가 만드는 富, 모두의 몫은 아니다",
+              "url": "https://www.donga.com/news/article/all/20261218/135227922/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A19",
+          "label": "A19",
+          "edition": "A",
+          "number": 19,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "“유산균으로 숙성시킨 2, 3등급 한우, 1+ 제쳐”… 수출길도 넓힌다[허진석의 톡톡 스타트업]",
+              "url": "https://www.donga.com/news/article/all/20261219/135228046/2",
+              "summary": ""
+            },
+            {
+              "title": "[오늘의 운세/12월 19일]",
+              "url": "https://www.donga.com/news/article/all/20261218/135228048/2",
+              "summary": ""
+            },
+            {
+              "title": "[오늘의 운세/12월 20일]",
+              "url": "https://www.donga.com/news/article/all/20261219/135228052/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A21",
+          "label": "A21",
+          "edition": "A",
+          "number": 21,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[오늘의 채널A]네팔 대홍수 참사현장서 만난 주민들",
+              "url": "https://www.donga.com/news/article/all/20261218/135228133/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A22",
+          "label": "A22",
+          "edition": "A",
+          "number": 22,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "“한쪽 등 튀어나온 사춘기 자녀… 혹시 특발성 척추측만증?”[베스트 닥터의 베스트 건강법]",
+              "url": "https://www.donga.com/news/article/all/20261218/135228066/2",
+              "summary": ""
+            },
+            {
+              "title": "[지표로 보는 경제]12월 19일",
+              "url": "https://www.donga.com/news/article/all/20261218/135228060/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A24",
+          "label": "A24",
+          "edition": "A",
+          "number": 24,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "고마나루에서 제민천까지, 천년고도 왕도심을 달리다[전승훈 기자의 아트로드]",
+              "url": "https://www.donga.com/news/article/all/20261218/135228074/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A25",
+          "label": "A25",
+          "edition": "A",
+          "number": 25,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "‘님의 침묵’ 100년, 詩로 다시 불러낸 만해 정신",
+              "url": "https://www.donga.com/news/article/all/20261218/135228721/2",
+              "summary": ""
+            },
+            {
+              "title": "뉴스위크, 오픈AI에 “저작물 무단 사용” 첫 집단소송",
+              "url": "https://www.donga.com/news/article/all/20261218/135228718/2",
+              "summary": ""
+            },
+            {
+              "title": "앤스로픽 공동창업자 아모데이… 美자수성가 여성 부호 1위 올라",
+              "url": "https://www.donga.com/news/article/all/20261218/135228710/2",
+              "summary": ""
+            },
+            {
+              "title": "본보 박형기 기자, 이달의 보도사진상",
+              "url": "https://www.donga.com/news/article/all/20261218/135228716/2",
+              "summary": ""
+            },
+            {
+              "title": "7대 종교 지도자 “내년 교황 방한 환영”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228706/2",
+              "summary": ""
+            },
+            {
+              "title": "[인사]외교부",
+              "url": "https://www.donga.com/news/article/all/20261218/135228714/2",
+              "summary": ""
+            },
+            {
+              "title": "[부고]김수자 씨 별세 外",
+              "url": "https://www.donga.com/news/article/all/20261218/135228712/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A26",
+          "label": "A26",
+          "edition": "A",
+          "number": 26,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[광화문에서/조건희]난폭 운전 잦아든 도로, 이제는 방심이 달린다",
+              "url": "https://www.donga.com/news/article/all/20261218/135228891/2",
+              "summary": ""
+            },
+            {
+              "title": "[동아시론/박종희]강대국 정상의 ‘말’이 곧 ‘세계 질서’는 아니다",
+              "url": "https://www.donga.com/news/article/all/20261218/135228888/2",
+              "summary": ""
+            },
+            {
+              "title": "[횡설수설/박희창]한은의 집단행동이 유별나 보이는 이유",
+              "url": "https://www.donga.com/news/article/all/20261218/135228886/2",
+              "summary": ""
+            },
+            {
+              "title": "[고양이 눈]“없는 것 빼곤 다 있습니다”",
+              "url": "https://www.donga.com/news/article/all/20261218/135228883/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A27",
+          "label": "A27",
+          "edition": "A",
+          "number": 27,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[오늘과 내일/우경임]누구도 정의를 독점할 순 없다",
+              "url": "https://www.donga.com/news/article/all/20261218/135228908/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]일반정부 부채 156조 급증… 습관성 추경 등이 키운 방만 재정",
+              "url": "https://www.donga.com/news/article/all/20261218/135228900/2",
+              "summary": ""
+            },
+            {
+              "title": "그 쪽지[박연준의 토요일은 시가 좋아]〈72〉",
+              "url": "https://www.donga.com/news/article/all/20261218/135228897/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]李 부정평가 60%대, 與 첫 데드크로스… 민심에 귀 막은 결과",
+              "url": "https://www.donga.com/news/article/all/20261218/135228905/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]집안싸움 하느라 견제도 대안 제시도 못 하는 무능한 국힘",
+              "url": "https://www.donga.com/news/article/all/20261218/135228902/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A28",
+          "label": "A28",
+          "edition": "A",
+          "number": 28,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "동아일보 발행정보",
+              "url": "https://www.donga.com/news/Pdf?mode=2",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "message": ""
+    },
+    {
+      "id": "mk",
+      "name": "매일경제",
+      "date": "2026-12-19",
+      "status": "자동 수집 완료",
+      "source": "https://www.mk.co.kr/today-paper/?date=20261219&section=A",
+      "pages": [
+        {
+          "key": "A1",
+          "label": "1면",
+          "edition": "A",
+          "number": 1,
+          "section": "작년 국고채 발행 113조 증가",
+          "articles": [
+            {
+              "title": "반도체벨트 소비 훈풍 … 서울보다 2배 뛰어 권선우,박창영 기자 성과급이 바꾼 소비 지도 동탄·평택·이천·기흥 등 3분기 소비지출 13% 늘어 서울 증가율 5.5% 뛰어넘어 내년 반도체 성과급 22조 지역 소비증가 이어질 듯",
+              "url": "https://www.mk.co.kr/news/economy/12238049",
+              "summary": ""
+            },
+            {
+              "title": "英 700년 '귀족 상원' 없앤다… 수도·철도 민영화도 대수술 김제관 기자 버넘총리, 국가개혁 10년계획 \"국민살림 위한 새 방향 제시\" 주택·에너지 등 공공성 강화 상원 선출제 전환 입법 추진",
+              "url": "https://www.mk.co.kr/news/world/12238053",
+              "summary": ""
+            },
+            {
+              "title": "현대차 13조 베팅 새만금 AIDC 확대 … 피지컬 AI 기지로 추동훈 기자 데이터센터에만 10조 투자 성장펀드·해외자본 유치 내년 3월 착공·2029년 가동",
+              "url": "https://www.mk.co.kr/news/business/12238050",
+              "summary": ""
+            },
+            {
+              "title": "나랏빚 156조 급증 … 부채비율 53% '역대 최고' 이수민 기자 작년 국고채 발행 113조 증가",
+              "url": "https://www.mk.co.kr/news/economy/12238051",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A2",
+          "label": "2면",
+          "edition": "A",
+          "number": 2,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "해킹범 최고 20년刑…피해은닉 기업엔 매출 3% 과징금 박성배 기자 정부, 사이버보안·개인정보보호 대책 발표 해킹범죄 법정 최고형 2배로 보안투자 기업은 과징금 경감 과기부·KISA '특사경' 추진 기반시설 침해 등 피해 클 땐 '해커 무력화 협의체'로 대응",
+              "url": "https://www.mk.co.kr/news/it/12237956",
+              "summary": ""
+            },
+            {
+              "title": "日기준금리 1.25%→1.5% 인상…31년 만에 최고 수준 이유섭 기자 올해 들어 3번째 금리 인상 日銀, 내년 추가 인상 시사 엔캐리 트레이드 청산 촉각",
+              "url": "https://www.mk.co.kr/news/world/12237955",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A3",
+          "label": "3면",
+          "edition": "A",
+          "number": 3,
+          "section": "기업대출 증가율 서울의 1.5배",
+          "articles": [
+            {
+              "title": "\"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충 권선우,박창영 기자 달라진 경기남부 소비 풍경 삼전닉스 호황 덕에 지갑 활짝 경기 백화점 결제 증가액 40% 평택 등 반도체 벨트 4곳 몰려 일부지역에 갇힌 '반도체 효과' 전국적으로 소비 온기 못 퍼져",
+              "url": "https://www.mk.co.kr/news/economy/12238007",
+              "summary": ""
+            },
+            {
+              "title": "협력사로 퍼지는 돈맥 … '반세권' 은행 실적, 서울 앞질러 진영태 기자 기업대출 증가율 서울의 1.5배",
+              "url": "https://www.mk.co.kr/news/society/12238008",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A4",
+          "label": "4면",
+          "edition": "A",
+          "number": 4,
+          "section": "대외관계·산업 정책 변화 美·中맞서 AI·반도체 육성",
+          "articles": [
+            {
+              "title": "버넘 개혁 키워드는 '공공 강화'… 상원 혁파해 지방경제 살린다 김제관,정슬기 기자 英 버넘 총리, 국가개혁 10년 계획… 정치·경제 대수술 5년간 에너지요금 70% 폭등에 부실 민영회사 공기업으로 전환 공공주택 공급에 103조원 투자 잉글랜드 전역 지방분권 확대 지역대표 신설 상원 개혁안에 상원 의장 \"미국식 교착 우려\"",
+              "url": "https://www.mk.co.kr/news/world/12238005",
+              "summary": ""
+            },
+            {
+              "title": "브렉시트 10년만에 'EU 복귀론' 정슬기 기자 대외관계·산업 정책 변화 美·中맞서 AI·반도체 육성",
+              "url": "https://www.mk.co.kr/news/world/12238004",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A5",
+          "label": "5면",
+          "edition": "A",
+          "number": 5,
+          "section": "美의회, 엡스타인법 재의결 공화당도 찬성표로 돌아서",
+          "articles": [
+            {
+              "title": "러트닉 \"베선트 탓\"… 청문회서 드러난 美 반도체 정책 내홍 최승진,한상헌 기자 엔비디아 청문회 출석해 3시간20분 내내 '책임회피' \"中과 협상하던 재무부·USTR 첨단 칩 수출통제 목록 뺀 것\" 러트닉 \"앨리스 황 곧 기소\" 젠슨 황엔 기소 불필요 주장 의원들 \"자격없다\" 맹비난 트럼프 \"자신 잘 변호했다\"",
+              "url": "https://www.mk.co.kr/news/it/12237960",
+              "summary": ""
+            },
+            {
+              "title": "日, 5년간 방위비 554조원 … 핵추진잠수함 도입 검토 이유섭,박동환 기자 '안보 3문서' 4년만에 개정 방위비 1.5배로 대폭 증액 GDP의 3%…美 핵우산 강화 정부, 日 독도 도발 강력항의",
+              "url": "https://www.mk.co.kr/news/politics/12237964",
+              "summary": ""
+            },
+            {
+              "title": "거부권 정치도 안통하네 트럼프 권력누수 본격화 김형주 기자 美의회, 엡스타인법 재의결 공화당도 찬성표로 돌아서",
+              "url": "https://www.mk.co.kr/news/world/12237962",
+              "summary": ""
+            },
+            {
+              "title": "\"국제사회 핵 이중잣대 … 北에 더 관대\" 한상헌 기자 구테흐스 유엔총장 퇴임 회견",
+              "url": "https://www.mk.co.kr/news/world/12237963",
+              "summary": ""
+            },
+            {
+              "title": "中 첨단칩 새 경로 뚫었나… 동남아 막히자 韓 우회설 한상헌 기자",
+              "url": "https://www.mk.co.kr/news/world/12237961",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A6",
+          "label": "6면",
+          "edition": "A",
+          "number": 6,
+          "section": "마러라고서 정상회담 한미동맹 위기론 불식하고 핵잠·우라늄농축 해법모색",
+          "articles": [
+            {
+              "title": "체면구긴 與 … 野 자중지란에도 지지율 밀려 박나은 기자 李·민주당 지지율 동반 최저 민주당 32%·국민의힘 33% 與, 청년 민심 간담회 열었지만 학생들 \"탄핵 기각땐 책임지나\" 호남 찾은 金에 중진 쓴소리만 박지원 \"예산자랑만 하냐\"",
+              "url": "https://www.mk.co.kr/news/politics/12237996",
+              "summary": ""
+            },
+            {
+              "title": "트럼프 \"골프채 가져오셨나\"… 한미정상 첫 라운드 기대감 오수현,김상준 기자 마러라고서 정상회담 한미동맹 위기론 불식하고 핵잠·우라늄농축 해법모색",
+              "url": "https://www.mk.co.kr/news/politics/12237997",
+              "summary": ""
+            },
+            {
+              "title": "법원행정처 없애고 전관예우 차단 … 與 '사법부 옥죄기' 홍성민 기자 김용민 '사법개혁 3법' 공개 탄핵 역풍에 당내 신중론도",
+              "url": "https://www.mk.co.kr/news/politics/12237998",
+              "summary": ""
+            },
+            {
+              "title": "장동혁 '한동훈 당게' 또 폭로 … \"가족 외 아이디 3개 더 있어\" 최희석 기자 野 대여투쟁 중 주도권 다툼 張 \"같은 IP로 글 수천건 작성\" 韓측 \"팀처럼 움직였다며 소설\"",
+              "url": "https://www.mk.co.kr/news/society/12238000",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A8",
+          "label": "8면",
+          "edition": "A",
+          "number": 8,
+          "section": "건설업 침체로 철강 직격탄 2년간 긴급경영자금 등 지원",
+          "articles": [
+            {
+              "title": "두차례 추경 후폭풍…1400조 넘어선 나랏빚 이수민 기자 작년 정부부채 156조 급증 민생지원 추경에 국고채 늘어 한전 등 公기관 합산빚 1900조 올 세수 늘며 부채비율 내려도 일각선 반도체 세입 착시 경고 與국민배당 지급땐 추가 악화",
+              "url": "https://www.mk.co.kr/news/economy/12238036",
+              "summary": ""
+            },
+            {
+              "title": "[금융 라운지] AI비서 전화 폭증에 … 은행들 AI상담원 앉힌다 김혜란 기자 AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련",
+              "url": "https://www.mk.co.kr/news/economy/12238042",
+              "summary": ""
+            },
+            {
+              "title": "달라지는 물가지수 품목 … AI구독료·마라탕 넣는다 김금이 기자 데이터처, 5년만에 지수 개편 고사리·저장장치 등은 제외 전월세·전기료 가중치 높여 11월 상승률 2.7%→2.8%로",
+              "url": "https://www.mk.co.kr/news/economy/12238044",
+              "summary": ""
+            },
+            {
+              "title": "인천 제물포구 '산업위기 선제대응지역' 지정 최예빈 기자 건설업 침체로 철강 직격탄 2년간 긴급경영자금 등 지원",
+              "url": "https://www.mk.co.kr/news/economy/12238039",
+              "summary": ""
+            },
+            {
+              "title": "정부, 대미투자 1호 76억불 추가송금 김희수 기자 텍사스 발전소 착공도 전에 연내 총 사업비 45% 보내",
+              "url": "https://www.mk.co.kr/news/economy/12238041",
+              "summary": ""
+            },
+            {
+              "title": "서울·분당·과천 등 12곳 … 토허제 내년6월까지 연장 박소은 기자",
+              "url": "https://www.mk.co.kr/news/realestate/12238037",
+              "summary": ""
+            },
+            {
+              "title": "우리금융 CIFO에 고원명 … 정보보호센터장에 박진호 이희수 기자",
+              "url": "https://www.mk.co.kr/news/economy/12238038",
+              "summary": ""
+            },
+            {
+              "title": "[표] 외국환율고시표",
+              "url": "https://www.mk.co.kr/news/economy/12238040",
+              "summary": ""
+            },
+            {
+              "title": "[표] 당좌거래정지",
+              "url": "https://www.mk.co.kr/news/economy/12238043",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A10",
+          "label": "10면",
+          "edition": "A",
+          "number": 10,
+          "section": "李대통령 페루 순방에 맞춰 韓기업 방산·광물협력 성과",
+          "articles": [
+            {
+              "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련 추동훈,박민기 기자 새만금 AIDC에 10조 투자 연초 발표보다 투자액 72% 쑥 국내 첫 'GPU PF금융' 주목 가상 공장서 로봇 동작 훈련 신차 설계·충돌시험까지 AI로 전력은 GW급 태양광 설비로",
+              "url": "https://www.mk.co.kr/news/business/12237944",
+              "summary": ""
+            },
+            {
+              "title": "HD현대, 페루서 잠수함 2척 건조 추진 … 고려아연은 현지 아연정광 10년 확보 안병준 기자 李대통령 페루 순방에 맞춰 韓기업 방산·광물협력 성과",
+              "url": "https://www.mk.co.kr/news/business/12237945",
+              "summary": ""
+            },
+            {
+              "title": "SK하이닉스 용인팹 … 방류수 개선 나선다 이덕주 기자 저수지 우회배출관로 등 설치 정부·지자체와 상생 협약",
+              "url": "https://www.mk.co.kr/news/business/12237946",
+              "summary": ""
+            },
+            {
+              "title": "LG전자·서울대 \"피지컬 AI 공동연구센터 설립\" 이승윤 기자 중장기 산학협력 MOU 체결",
+              "url": "https://www.mk.co.kr/news/it/12237948",
+              "summary": ""
+            },
+            {
+              "title": "앰코, 인천 송도에 반도체검사시설 준공 나현준 기자 전남광주 패키징공장도 속도",
+              "url": "https://www.mk.co.kr/news/economy/12237949",
+              "summary": ""
+            },
+            {
+              "title": "'AIDC용 반도체 변압기’ … LS일렉, 美서 특허 획득 이진한 기자",
+              "url": "https://www.mk.co.kr/news/business/12237947",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A11",
+          "label": "11면",
+          "edition": "A",
+          "number": 11,
+          "section": "삼성물산은 싱가포르서 낭보 1.9조 화력발전소 건설 공사",
+          "articles": [
+            {
+              "title": "AI안경 몰래 촬영·녹음 막는다지만… 박성배 기자 개보위 가이드라인 마련 촬영 표시 장치 설치하고 얼굴가림 기능 제공 권고도 강제력 없어 실효성 의문 메타 등 해외사 압박 어렵고 이용자 자율에만 맡겨 한계",
+              "url": "https://www.mk.co.kr/news/it/12237936",
+              "summary": ""
+            },
+            {
+              "title": "유럽 코스트코 뚫은 정관장 … 에브리타임 판매 시작 공준호 기자 영국 주요 도시에서 판매 까다로운 심사 문턱 넘어 H&B 전문점 입점도 추진 대만·中·美서도 매출 늘어",
+              "url": "https://www.mk.co.kr/news/business/12237935",
+              "summary": ""
+            },
+            {
+              "title": "'농슬라' 대동, 회생절차 신청 양세호 기자 차입금 부담에 유동성 악화 자율 구조조정 프로그램 요청 \"채권단과 정상화 계획 논의\"",
+              "url": "https://www.mk.co.kr/news/business/12237938",
+              "summary": ""
+            },
+            {
+              "title": "대우건설 3.2조 해외LNG 수주 '잭팟' 임영신,정호준 기자 삼성물산은 싱가포르서 낭보 1.9조 화력발전소 건설 공사",
+              "url": "https://www.mk.co.kr/news/business/12237937",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A13",
+          "label": "13면",
+          "edition": "A",
+          "number": 13,
+          "section": "우선매수권 행사하지 않기로 주주환원·신사업 '실탄' 확보",
+          "articles": [
+            {
+              "title": "마이크론 호실적도 '반도체 투심' 못 살렸다 정석환,한지연 기자 코스피는 약보합 마감 '선방' 시장 눈높이 못 미친 전망치에 분기 최대 실적에도 주가 급락 앤트로픽 대규모 칩구매 추진 中빅테크의 메모리 발주 축소 호재·악재 뒤섞이며 투심혼란 코스피 '검은 금요일' 피했지만 외국인은 11거래일째 내다팔아",
+              "url": "https://www.mk.co.kr/news/stock/12238026",
+              "summary": ""
+            },
+            {
+              "title": "인수 대신 투자금 회수 … F&F, 테일러메이드서 1조 벌어 우수민 기자 우선매수권 행사하지 않기로 주주환원·신사업 '실탄' 확보",
+              "url": "https://www.mk.co.kr/news/stock/12238028",
+              "summary": ""
+            },
+            {
+              "title": "현대모비스, 램프 분할 예정대로…반대주식 1.6조원 사들인후 소각 박민기 기자 물적분할후 매각 그대로 추진 되레 주주환원 확대 기회 삼아 미래 모빌리티 사업재편 속도",
+              "url": "https://www.mk.co.kr/news/business/12238027",
+              "summary": ""
+            },
+            {
+              "title": "테슬라 의장 연임 반대한 국민연금 왜? 정재원 기자 \"주주권익 침해할 우려\" 머스크 재선임엔 찬성 M7서도 잇단 반대표",
+              "url": "https://www.mk.co.kr/news/stock/12238029",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A15",
+          "label": "15면",
+          "edition": "A",
+          "number": 15,
+          "section": "여협 \"여성·범죄 피해자 부담\"",
+          "articles": [
+            {
+              "title": "\"지금껏 배워왔던 삼권분립 안지켜져 분노\" 문소정 기자 이지민 고대 총학 비대위원장 총학아닌 일반 학생들 요구로 기말고사기간에 2200명 결집 한겨울 추위 뚫고 밤샘 총회 98.4% 압도적 찬성 규탄 결의 \"진영 떠나 민주주의 지켜야\"",
+              "url": "https://www.mk.co.kr/news/society/12237989",
+              "summary": ""
+            },
+            {
+              "title": "올 서울대 수시 최초합격생 일반고 출신이 절반 넘었다 권한울 기자 6년來 최고…\"내신 영향 커지고 수능 영어 쉬워진 영향\" 전년도 대비 2%P 늘어나 영재·특목고 비중은 감소 서울대학교",
+              "url": "https://www.mk.co.kr/news/society/12237991",
+              "summary": ""
+            },
+            {
+              "title": "曺측 \"탄핵소추권 남용 초점\" 법원 내부 반발도 연일 고조 성채윤,김민소 기자 조희대, 제출 임박한 답변서 \"사법부 전체의 문제\" 강조 내주 판사회의 메시지도 촉각",
+              "url": "https://www.mk.co.kr/news/society/12237988",
+              "summary": ""
+            },
+            {
+              "title": "국내 최대 여성단체까지 '조희대 탄핵 반대' 시위 임경진 기자 여협 \"여성·범죄 피해자 부담\"",
+              "url": "https://www.mk.co.kr/news/politics/12237992",
+              "summary": ""
+            },
+            {
+              "title": "한준호 저격한 임은정 \"헌혈·골수 구별 못하는데 경찰청·중수청은 하겠나\" 성채윤 기자",
+              "url": "https://www.mk.co.kr/news/society/12238077",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A16",
+          "label": "16면",
+          "edition": "A",
+          "number": 16,
+          "section": "[표] 베스트셀러",
+          "articles": [
+            {
+              "title": "\"이 선택은 내가 한거야\" 그 믿음을 흔든 정체는… AI의 각본 김유태 기자 \"비합리적이고 충동적인 존재 인간을 어떤 방향으로 이끌까\" 긍정적으로 이끈 게 넛지라면 이번엔 악용하는 기술에 주목 추천 알고리즘·딥페이크 위장 AI가 인간의 취약성 파고들며 선택 조작도 갈수록 정교해져 검색엔진, 선택엔진으로 진화 인간의 숙고·자율성 위협받아",
+              "url": "https://www.mk.co.kr/news/culture/12237850",
+              "summary": ""
+            },
+            {
+              "title": "\"빅뱅 이전엔 뭐가 있었을까\" … 뜨거운 우주론 논쟁 속으로 김대은 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237847",
+              "summary": ""
+            },
+            {
+              "title": "달콤함에 숨은 '쓰디쓴 진실' 설탕의 유혹서 빠져나오는 법 구정근 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237849",
+              "summary": ""
+            },
+            {
+              "title": "잘 끝낸 사람에게 다음 기회도 온다 김유태 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237848",
+              "summary": ""
+            },
+            {
+              "title": "[표] 베스트셀러",
+              "url": "https://www.mk.co.kr/news/culture/12237846",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A17",
+          "label": "17면",
+          "edition": "A",
+          "number": 17,
+          "section": "인류 절반의 언어를 낳은 고대어의 기원을 찾아서…",
+          "articles": [
+            {
+              "title": "동박새가 옮기고, 들쥐가 심고… 동백꽃은 혼자 피지 않았다 정유정 기자 능소화 꽃 안쪽의 주황색 선 꿀벌 부르기 위한 안내 신호 곤충과 공존 택한 유카나무 나방에게 씨앗 내주고 번식 꽃·곤충·동물 수천만년 공생",
+              "url": "https://www.mk.co.kr/news/culture/12237867",
+              "summary": ""
+            },
+            {
+              "title": "신간 다이제스트 김유태 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237864",
+              "summary": ""
+            },
+            {
+              "title": "[김유태 기자의 책에 대한 책] \"인도유럽어의 빅뱅이 지금 우리의 언어를 만들었다\" 김유태 기자 인류 절반의 언어를 낳은 고대어의 기원을 찾아서…",
+              "url": "https://www.mk.co.kr/news/culture/12237868",
+              "summary": ""
+            },
+            {
+              "title": "국민에게 아첨하는 정치인, 민주주의를 좀먹는 적 김유태 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237866",
+              "summary": ""
+            },
+            {
+              "title": "이주의 새책 김유태 기자",
+              "url": "https://www.mk.co.kr/news/culture/12237865",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A18",
+          "label": "18면",
+          "edition": "A",
+          "number": 18,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "스키즈·NCT위시 고척스카이돔, 아이브·태연 올림픽체조경기장 … 정미년 달구는 K팝 ★ 김대은 기자 새해 벽두부터 K팝 아이돌 대형 콘서트 줄이어 올림픽공원 핸드볼 경기장 마마무·이준호 콘서트 대기 영종도 네이버 아레나에선 에이티즈 월드투어 첫공연",
+              "url": "https://www.mk.co.kr/news/culture/12237842",
+              "summary": ""
+            },
+            {
+              "title": "시카고·파리 만국박람회에 간 조선의 유물 … Korea를 알리는 시작이었다 정유정 기자 국립고궁박물관 '만국박람회'展 당시 선보였던 유물 180점 한자리에 전통악기·의장기 5점 등 국내 첫선 정경원의 시카고박람회 기록 공개",
+              "url": "https://www.mk.co.kr/news/culture/12237841",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A19",
+          "label": "19면",
+          "edition": "A",
+          "number": 19,
+          "section": "신단수·미래를 여는 창",
+          "articles": [
+            {
+              "title": "[매경주최 신한은행 세계 기선전] 신민준 역전승…예상 승률 2%서 뒤집었다 조효성 기자 매경 주최 세계기선전 32강 中 스웨 상대로 짜릿한 승리 김명훈은 188수 불계승 하고 강동윤도 이치리키 료 제압 초대 챔피언 박정환은 덜미 최근 상승 변상일도 탈락 32강 둘째날엔 신진서 출격",
+              "url": "https://www.mk.co.kr/news/sports/12238017",
+              "summary": ""
+            },
+            {
+              "title": "오늘의 운세 2026년 12월 19일 土(음력 11월 11일)·2026년 12월 20일 日(음력 11월 12일) 신단수·미래를 여는 창",
+              "url": "https://www.mk.co.kr/news/society/12238013",
+              "summary": ""
+            },
+            {
+              "title": "\"팬들 온몸에 소름돋게 할 용기 있는 축구 펼칠 것\" 김지한 기자 모레노 축구대표팀 감독 취임 기자회견서 철학·계획 밝혀 높은 점유율·전방 압박 강조 손흥민 주장 체제 당분간 유지",
+              "url": "https://www.mk.co.kr/news/sports/12238016",
+              "summary": ""
+            },
+            {
+              "title": "[매경주최 신한은행 세계 기선전] 바둑 신선만 손에 쥐는 '숭례문 트로피' 탐나네 조효성 기자 역사적 의미 바탕으로 제작 부상인 명품 챔피언백도 눈길",
+              "url": "https://www.mk.co.kr/news/sports/12238015",
+              "summary": ""
+            },
+            {
+              "title": "신청 기간 24일 남았는데… KPGA 윈터투어 돌연 취소 임정우 기자",
+              "url": "https://www.mk.co.kr/news/sports/12238014",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A20",
+          "label": "20면",
+          "edition": "A",
+          "number": 20,
+          "section": "[MBN] 가수 성리와 반찬 여왕의 맛있는 만남 알토란 (日 오후 5시)",
+          "articles": [
+            {
+              "title": "경쟁사 콘텐츠도 판다 … OTT '적과의 동침' 오찬종 기자 디즈니+ 타사 구독상품 판매 유통 수수료·광고 수익 노려 티빙·웨이브도 디즈니와 제휴 독점작 넘어 플랫폼 경쟁으로",
+              "url": "https://www.mk.co.kr/news/culture/12237887",
+              "summary": ""
+            },
+            {
+              "title": "[MBN] 가수 성리와 반찬 여왕의 맛있는 만남 알토란 (日 오후 5시)",
+              "url": "https://www.mk.co.kr/news/culture/12237889",
+              "summary": ""
+            },
+            {
+              "title": "[MBN] 아들 노래에 되살아난 엄마의 기억 언포게터블 듀엣2 (土 오후 9시 20분)",
+              "url": "https://www.mk.co.kr/news/culture/12237888",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A21",
+          "label": "21면",
+          "edition": "A",
+          "number": 21,
+          "section": "[매경춘추] 얼음 녹인 보석",
+          "articles": [
+            {
+              "title": "中企 맘껏 쓸수 있게, 공공 AI인프라 도입을 김혜순,사진한주형 기자 서경란 IBK기업은행 경제연구소장 세계 어디보다 지원책 많아 기존 정책 촘촘한 연결 필요 성과 중심으로 재설계해야 20년간 靑·국책硏 두루 경험 100가지 제언 책으로 펴내",
+              "url": "https://www.mk.co.kr/news/society/12237974",
+              "summary": ""
+            },
+            {
+              "title": "[매경춘추] 얼음 녹인 보석",
+              "url": "https://www.mk.co.kr/news/contributors/12237973",
+              "summary": ""
+            },
+            {
+              "title": "[표] 주말 레저 날씨",
+              "url": "https://www.mk.co.kr/news/society/12237982",
+              "summary": ""
+            },
+            {
+              "title": "제2의 창업 나서는 엔씨 … 김택진 원톱체제로 전환 최근도 기자 3년만에 단독대표 맡기로 신규 IP개발에 속도낼 듯",
+              "url": "https://www.mk.co.kr/news/it/12237975",
+              "summary": ""
+            },
+            {
+              "title": "[포토] 우리은행 미술대회 시상식",
+              "url": "https://www.mk.co.kr/news/economy/12237979",
+              "summary": ""
+            },
+            {
+              "title": "광복회 등 12개 단체에 온기 나눈 한미반도체 이덕주 기자 1억3천만원 기부금 전달",
+              "url": "https://www.mk.co.kr/news/society/12237978",
+              "summary": ""
+            },
+            {
+              "title": "본지 김유신·차창희 기자…경제부문 '이달의 기자상' 진영태 기자 '현장 맡겨진 세법해석 논란' 기획",
+              "url": "https://www.mk.co.kr/news/society/12237976",
+              "summary": ""
+            },
+            {
+              "title": "산타로 변신한 류현진…이수그룹과 도시락 나눔 이덕주 기자",
+              "url": "https://www.mk.co.kr/news/society/12237977",
+              "summary": ""
+            },
+            {
+              "title": "[부음] 배영숙씨 별세 외",
+              "url": "https://www.mk.co.kr/news/society/12237981",
+              "summary": ""
+            },
+            {
+              "title": "[인사] 외교부 / 해양수산부 / 계룡건설",
+              "url": "https://www.mk.co.kr/news/society/12237980",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A22",
+          "label": "22면",
+          "edition": "A",
+          "number": 22,
+          "section": "[장은수의 책과 미래] 리플리 증후군",
+          "articles": [
+            {
+              "title": "[이지현의 미술래잡기] 작은 '펀치'가 우리를 안았다 일본 아기원숭이 펀치 어미로부터 버려졌으나 새로운 행동들 배워가며 인간에게 위로와 용기 줘 동물원은 교육의 장이며 나를 비추는 거울이기도 하늘로 간 펀치야 고마워",
+              "url": "https://www.mk.co.kr/news/contributors/12237922",
+              "summary": ""
+            },
+            {
+              "title": "[최은규의 클래식 공감] 베토벤 '합창교향곡' 12월 '합창' 공연의 계절 세계역사와 함께한 명곡 환희 표현한 웅장한 음악",
+              "url": "https://www.mk.co.kr/news/contributors/12237924",
+              "summary": ""
+            },
+            {
+              "title": "[장은수의 책과 미래] 리플리 증후군",
+              "url": "https://www.mk.co.kr/news/contributors/12237923",
+              "summary": ""
+            },
+            {
+              "title": "[김정석의 집중선] 마침표 김정석 기자",
+              "url": "https://www.mk.co.kr/news/columnists/12237925",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A23",
+          "label": "23면",
+          "edition": "A",
+          "number": 23,
+          "section": "추위에 밤새우며 '탄핵 규탄' 고대생 2천명…與 부끄럽지 않나 [사설]",
+          "articles": [
+            {
+              "title": "[세상사는 이야기] 반짝이던 순간들 찬바람 속 떠올린 온기 작은 생명 향한 다정함 함께 걷는 도반의 길 그 온기로 평온 깃들길",
+              "url": "https://www.mk.co.kr/news/contributors/12237917",
+              "summary": ""
+            },
+            {
+              "title": "추위에 밤새우며 '탄핵 규탄' 고대생 2천명…與 부끄럽지 않나 [사설]",
+              "url": "https://www.mk.co.kr/news/editorial/12237920",
+              "summary": ""
+            },
+            {
+              "title": "'미래기금 20조'로 주식 투자 하겠다는 위험한 발상 [사설]",
+              "url": "https://www.mk.co.kr/news/editorial/12237919",
+              "summary": ""
+            },
+            {
+              "title": "중독 부르는 SNS 무한 스크롤·자동 재생에 철퇴 내린 EU [사설]",
+              "url": "https://www.mk.co.kr/news/editorial/12237918",
+              "summary": ""
+            },
+            {
+              "title": "[필동정담] 이삭 토스트 김슬기 기자",
+              "url": "https://www.mk.co.kr/news/columnists/12237916",
+              "summary": ""
+            },
+            {
+              "title": "1 오늘의 운세 2026년 12월 19일 土(음력 11월 11일)·2026년 12월 20일 日(음력 11월 12일)",
+              "url": "https://www.mk.co.kr/news/society/12238013",
+              "summary": ""
+            },
+            {
+              "title": "2 \"테슬라는 기본, 수입차 한 대 더\"… 동탄百 명품매출은 35% 껑충",
+              "url": "https://www.mk.co.kr/news/economy/12238007",
+              "summary": ""
+            },
+            {
+              "title": "3 AI안경 몰래 촬영·녹음 막는다지만…",
+              "url": "https://www.mk.co.kr/news/it/12237936",
+              "summary": ""
+            },
+            {
+              "title": "4 한준호 저격한 임은정 \"헌혈·골수 구별 못하는데 경찰청·중수청은 하겠나\"",
+              "url": "https://www.mk.co.kr/news/society/12238077",
+              "summary": ""
+            },
+            {
+              "title": "5 이주의 새책",
+              "url": "https://www.mk.co.kr/news/culture/12237865",
+              "summary": ""
+            },
+            {
+              "title": "1 면 종합",
+              "url": "javascript:",
+              "summary": ""
+            },
+            {
+              "title": "2 면 종합",
+              "url": "javascript:",
+              "summary": ""
+            },
+            {
+              "title": "3 면 반도체벨트 소비 폭발",
+              "url": "javascript:",
+              "summary": ""
+            },
+            {
+              "title": "4 면 英국가 대개조",
+              "url": "javascript:",
+              "summary": ""
+            },
+            {
+              "title": "5 면 World",
+              "url": "javascript:",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "message": ""
+    },
+    {
+      "id": "hani",
+      "name": "한겨레",
+      "date": "2026-12-19",
+      "status": "구독/로그인 기반",
+      "source": "https://newsviews.hani.co.kr/",
+      "pages": [],
+      "message": "공개 접근 범위 내 연동 방식 검토 중입니다."
+    },
+    {
+      "id": "khan",
+      "name": "경향신문",
+      "date": "2026-12-19",
+      "status": "유료 지면보기",
+      "source": "https://epaper.khan.co.kr/",
+      "pages": [],
+      "message": "공개 접근 범위 내 연동 방식 검토 중입니다."
+    },
+    {
+      "id": "hankyung",
+      "name": "한국경제",
+      "date": "2026-12-19",
+      "status": "연동 예정",
+      "source": "https://www.hankyung.com/",
+      "pages": []
+    },
+    {
+      "id": "chosun",
+      "name": "조선일보",
+      "date": "2026-12-19",
+      "status": "연동 예정",
+      "source": "https://www.chosun.com/",
+      "pages": []
+    },
+    {
+      "id": "joongang",
+      "name": "중앙일보",
+      "date": "2026-12-19",
+      "status": "연동 예정",
+      "source": "https://www.joongang.co.kr/",
+      "pages": []
+    },
+    {
+      "id": "seoul",
+      "name": "서울신문",
+      "date": "2026-12-19",
+      "status": "연동 예정",
+      "source": "https://www.seoul.co.kr/",
+      "pages": []
+    }
+  ]
+}
