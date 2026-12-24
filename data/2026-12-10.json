@@ -1,14 +1,834 @@
 {
-  "generated_at": "2026-12-23T11:48:15.167100+09:00",
+  "generated_at": "2026-12-24T11:53:42.593881+09:00",
   "papers": [
     {
       "id": "donga",
       "name": "동아일보",
       "date": "2026-12-10",
-      "status": "수집 오류: HTTPError",
-      "source": "https://www.donga.com/news/Pdf",
-      "pages": [],
-      "message": "자동 수집 중 오류가 발생했습니다."
+      "status": "자동 수집 완료",
+      "source": "https://www.donga.com/news/Pdf?ymd=20261210",
+      "pages": [
+        {
+          "key": "A1",
+          "label": "A1",
+          "edition": "A",
+          "number": 1,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "대법원장 탄핵, ‘시작 버튼’ 눌렀다",
+              "url": "https://www.donga.com/news/article/all/20261210/135173280/2",
+              "summary": ""
+            },
+            {
+              "title": "반도체가 키운 경제규모… “올 국민소득 4만5000달러”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173276/2",
+              "summary": ""
+            },
+            {
+              "title": "한준호가 해명해야할 의혹 최소 33개… 野 “청문회 열흘은 해야”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173278/2",
+              "summary": ""
+            },
+            {
+              "title": "AI인프라 주도권 잡기 나선 삼성, 美 ‘모덱서스’ 145억달러에 인수",
+              "url": "https://www.donga.com/news/article/all/20261210/135173292/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A2",
+          "label": "A2",
+          "edition": "A",
+          "number": 2,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "AI인프라 주도권 잡기 나선 삼성, 美 ‘모덱서스’ 145억달러에 인수",
+              "url": "https://www.donga.com/news/article/all/20261210/135173292/2",
+              "summary": ""
+            },
+            {
+              "title": "정부, AI 데이터센터 입주 규제 풀고 반도체팹 전력-용수시설 인허가 단축",
+              "url": "https://www.donga.com/news/article/all/20261210/135173290/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A3",
+          "label": "A3",
+          "edition": "A",
+          "number": 3,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "브레이크 없는 與, ‘조희대 탄핵안’ 보고 다음날 표결 밀어붙여",
+              "url": "https://www.donga.com/news/article/all/20261210/135173288/2",
+              "summary": ""
+            },
+            {
+              "title": "김민석-양부남 “염력 모아 대법원장 탄핵을”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173286/2",
+              "summary": ""
+            },
+            {
+              "title": "국힘 “탄핵 중단하라” 연좌농성… 강행땐 국회 보이콧 검토",
+              "url": "https://www.donga.com/news/article/all/20261210/135173283/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A4",
+          "label": "A4",
+          "edition": "A",
+          "number": 4,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "與 “李 파기환송, 한덕수 대선출마 명분 활용… 曺 선거 개입” 주장",
+              "url": "https://www.donga.com/news/article/all/20261210/135173298/2",
+              "summary": ""
+            },
+            {
+              "title": "헌법재판관 9명중 6명 찬성땐 曺 탄핵",
+              "url": "https://www.donga.com/news/article/all/20261210/135173296/2",
+              "summary": ""
+            },
+            {
+              "title": "헌재, 대법관 불러 전원합의체 심리과정 물을수도",
+              "url": "https://www.donga.com/news/article/all/20261210/135173294/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A5",
+          "label": "A5",
+          "edition": "A",
+          "number": 5,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "한준호가 해명해야할 의혹 최소 33개… 野 “청문회 열흘은 해야”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173278/2",
+              "summary": ""
+            },
+            {
+              "title": "靑, 한준호 리스크에도 “리더십 발휘할 수 있는 사람”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173301/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A6",
+          "label": "A6",
+          "edition": "A",
+          "number": 6,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "반도체가 키운 경제규모… “올 국민소득 4만5000달러”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173276/2",
+              "summary": ""
+            },
+            {
+              "title": "李 “재건축-재개발 몰리면 전월세 문제 생겨… 순차 정비를”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173310/2",
+              "summary": ""
+            },
+            {
+              "title": "강금실 “한미훈련, 전략적으로 중단-축소 가능”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173306/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A8",
+          "label": "A8",
+          "edition": "A",
+          "number": 8,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도",
+              "url": "https://www.donga.com/news/article/all/20261210/135173111/2",
+              "summary": ""
+            },
+            {
+              "title": "감사원 “노태악 배우자, 해외 초청 없는데도 남편 출장 동행”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173108/2",
+              "summary": ""
+            },
+            {
+              "title": "北, 39일만에 탄도미사일… 한미핵협의 직후 도발",
+              "url": "https://www.donga.com/news/article/all/20261210/135173106/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A10",
+          "label": "A10",
+          "edition": "A",
+          "number": 10,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "‘방산 메가기업’ 경쟁… “우주 아우르는 한국형 록히드마틴 필요”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173037/2",
+              "summary": ""
+            },
+            {
+              "title": "‘국비 1조’ 제2우주센터 고흥에… 재사용 로켓 발사장 만든다",
+              "url": "https://www.donga.com/news/article/all/20261210/135173040/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A12",
+          "label": "A12",
+          "edition": "A",
+          "number": 12,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "폭설 덮친 강원, 개나리 핀 서울",
+              "url": "https://www.donga.com/news/article/all/20261210/135172995/2",
+              "summary": ""
+            },
+            {
+              "title": "공무원 86% “민원 지옥 경험”에… 기피 업무하면 승진 가점까지",
+              "url": "https://www.donga.com/news/article/all/20261210/135173010/2",
+              "summary": ""
+            },
+            {
+              "title": "중국인들에 300만~400만원씩 받고 ‘가짜 난민’ 알선",
+              "url": "https://www.donga.com/news/article/all/20261210/135172999/2",
+              "summary": ""
+            },
+            {
+              "title": "AI 번역 숨기고 책낸 ‘글항아리’, 사과-판매중단",
+              "url": "https://www.donga.com/news/article/all/20261210/135173001/2",
+              "summary": ""
+            },
+            {
+              "title": "올해 국내 출입국 1억명 첫 돌파… 외국인 21% 늘어",
+              "url": "https://www.donga.com/news/article/all/20261210/135173003/2",
+              "summary": ""
+            },
+            {
+              "title": "묵호항 어판장 새벽에 불, 점포 20곳 피해",
+              "url": "https://www.donga.com/news/article/all/20261210/135173005/2",
+              "summary": ""
+            },
+            {
+              "title": "“가석방 없는 무기형으로 흉악범 영구 격리”… 법무부, 사형과 무기징역 사이 새 형벌 추진",
+              "url": "https://www.donga.com/news/article/all/20261210/135172997/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A14",
+          "label": "A14",
+          "edition": "A",
+          "number": 14,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "요양병원 간병비 환자 부담률 최대 20%로 낮춘다",
+              "url": "https://www.donga.com/news/article/all/20261210/135173023/2",
+              "summary": ""
+            },
+            {
+              "title": "작년 출생아 기대수명 84세… 남성 81.2세, 여성은 86.9세",
+              "url": "https://www.donga.com/news/article/all/20261210/135173016/2",
+              "summary": ""
+            },
+            {
+              "title": "기말고사 전 소매 걷고 ‘부정행위 물품’ 검사",
+              "url": "https://www.donga.com/news/article/all/20261210/135173020/2",
+              "summary": ""
+            },
+            {
+              "title": "먹는 임신중지약 ‘미프지미소’ 국내 첫 허가… 이르면 내년 1분기, 미성년자에도 처방한다",
+              "url": "https://www.donga.com/news/article/all/20261210/135173018/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A16",
+          "label": "A16",
+          "edition": "A",
+          "number": 16,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "12월에도 ‘앵앵’… 서울 때아닌 모기 전쟁",
+              "url": "https://www.donga.com/news/article/all/20261210/135172597/2",
+              "summary": ""
+            },
+            {
+              "title": "구로 온수역 일대 최고 42층, 2047채 공급",
+              "url": "https://www.donga.com/news/article/all/20261209/135172593/2",
+              "summary": ""
+            },
+            {
+              "title": "서울 연말 심야 택시 1000대 증차… 버스 막차는 새벽 1시",
+              "url": "https://www.donga.com/news/article/all/20261210/135172595/2",
+              "summary": ""
+            },
+            {
+              "title": "물고기-거북이… 종로에 ‘수족관거리’",
+              "url": "https://www.donga.com/news/article/all/20261209/135172590/2",
+              "summary": ""
+            },
+            {
+              "title": "시흥, 소상공인에 40억 특례보증… 이자 일부도 지원",
+              "url": "https://www.donga.com/news/article/all/20261209/135172591/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A18",
+          "label": "A18",
+          "edition": "A",
+          "number": 18,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "트럼프 핵심 참모들 줄이탈… 10년 보좌한 공보국장도 떠난다",
+              "url": "https://www.donga.com/news/article/all/20261209/135173034/2",
+              "summary": ""
+            },
+            {
+              "title": "옛 동독지역서 극우 州총리 선출… 반대 시위대 몰리자 경비 강화",
+              "url": "https://www.donga.com/news/article/all/20261209/135173032/2",
+              "summary": ""
+            },
+            {
+              "title": "37세 美 진보 아이콘 ‘AOC’, 척 슈머 자리에 도전장",
+              "url": "https://www.donga.com/news/article/all/20261209/135173030/2",
+              "summary": ""
+            },
+            {
+              "title": "美정부, 앨리스 황 연계된 中기업인 기소… “엔비디아 칩 탑재 25억달러 서버 밀반출”",
+              "url": "https://www.donga.com/news/article/all/20261209/135173027/2",
+              "summary": ""
+            },
+            {
+              "title": "이번엔 日요코하마서 중국인 여성 폭행 당해",
+              "url": "https://www.donga.com/news/article/all/20261209/135173025/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A20",
+          "label": "A20",
+          "edition": "A",
+          "number": 20,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[단독]“모든 존재는 사라지지만 ‘연결’이 남아”",
+              "url": "https://www.donga.com/news/article/all/20261210/135172861/2",
+              "summary": ""
+            },
+            {
+              "title": "거울 속 모습만 달라졌을 뿐… 난 하나도 변하지 않았는데",
+              "url": "https://www.donga.com/news/article/all/20261210/135172863/2",
+              "summary": ""
+            },
+            {
+              "title": "‘두번째 시그널’ 시청자 예상 뒤엎고 확 달라졌다",
+              "url": "https://www.donga.com/news/article/all/20261210/135172859/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A21",
+          "label": "A21",
+          "edition": "A",
+          "number": 21,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[오늘의 채널A]대법원장 탄핵소추안 발의 파장은…",
+              "url": "https://www.donga.com/news/article/all/20261210/135172743/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A22",
+          "label": "A22",
+          "edition": "A",
+          "number": 22,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "대기 시간 단축… 암 환자 내원 3일 만에 치료 계획 완성",
+              "url": "https://www.donga.com/news/article/all/20261210/135172492/2",
+              "summary": ""
+            },
+            {
+              "title": "마운자로 맞으면 피임약 먹어도 임신 가능성",
+              "url": "https://www.donga.com/news/article/all/20261210/135172494/2",
+              "summary": ""
+            },
+            {
+              "title": "[만화 그리는 의사들]〈433〉재발성 칸디다의 치료 방법",
+              "url": "https://www.donga.com/news/article/all/20261210/135172496/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A23",
+          "label": "A23",
+          "edition": "A",
+          "number": 23,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "지방 의대 정시 45% 지역 학생 몫… 수도권 수험생엔 ‘좁은 문’",
+              "url": "https://www.donga.com/news/article/all/20261210/135172505/2",
+              "summary": ""
+            },
+            {
+              "title": "“AI 시대의 학교 교육, 학업성취도보단 공동 번영을 목표 삼아야”",
+              "url": "https://www.donga.com/news/article/all/20261210/135172502/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A24",
+          "label": "A24",
+          "edition": "A",
+          "number": 24,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "동료가 뽑은 ‘최고의 별’ 김민솔 “내년 5승 목표”",
+              "url": "https://www.donga.com/news/article/all/20261210/135172899/2",
+              "summary": ""
+            },
+            {
+              "title": "12번째 우승 향해…",
+              "url": "https://www.donga.com/news/article/all/20261210/135172907/2",
+              "summary": ""
+            },
+            {
+              "title": "160.3km vs 160.3km… 동갑내기 곽빈-안우진, 빅매치 예고",
+              "url": "https://www.donga.com/news/article/all/20261210/135172910/2",
+              "summary": ""
+            },
+            {
+              "title": "[오늘의 운세/12월 10일]",
+              "url": "https://www.donga.com/news/article/all/20261210/135172901/2",
+              "summary": ""
+            },
+            {
+              "title": "한국 여자 쇼트트랙 대표 ‘최우수팀’ 선정",
+              "url": "https://www.donga.com/news/article/all/20261210/135172903/2",
+              "summary": ""
+            },
+            {
+              "title": "이현중, 美 G리그 세번째 더블더블",
+              "url": "https://www.donga.com/news/article/all/20261210/135172905/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A27",
+          "label": "A27",
+          "edition": "A",
+          "number": 27,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "침수주택서, 뒤집힌 선박서… 시민 구한 영웅들",
+              "url": "https://www.donga.com/news/article/all/20261210/135173092/2",
+              "summary": ""
+            },
+            {
+              "title": "포스코, 이웃사랑 성금 100억 기탁",
+              "url": "https://www.donga.com/news/article/all/20261210/135173097/2",
+              "summary": ""
+            },
+            {
+              "title": "‘나는 행복합니다’ 윤항기 “65주년 공연 수익 기부”",
+              "url": "https://www.donga.com/news/article/all/20261210/135173090/2",
+              "summary": ""
+            },
+            {
+              "title": "오바마가 뽑은 올해의 영화 17편에 ‘가능한 사랑’도",
+              "url": "https://www.donga.com/news/article/all/20261210/135173100/2",
+              "summary": ""
+            },
+            {
+              "title": "‘그래픽 노블’의 대가 프랭크 밀러 별세",
+              "url": "https://www.donga.com/news/article/all/20261210/135173104/2",
+              "summary": ""
+            },
+            {
+              "title": "‘부캉이’ 이어, 제주항엔 아기 참돌고래 찾아와",
+              "url": "https://www.donga.com/news/article/all/20261210/135173095/2",
+              "summary": ""
+            },
+            {
+              "title": "한국어반 해외학교 3000곳 돌파… K컬처 인기에 1년새 356곳 늘어",
+              "url": "https://www.donga.com/news/article/all/20261210/135173086/2",
+              "summary": ""
+            },
+            {
+              "title": "[부고]곽종남 씨 별세 外",
+              "url": "https://www.donga.com/news/article/all/20261210/135173102/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A28",
+          "label": "A28",
+          "edition": "A",
+          "number": 28,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[글로벌 이슈/김상운]AI 암호 해독 쇼크… 86년 전 ‘암호 전쟁’의 교훈",
+              "url": "https://www.donga.com/news/article/all/20261209/135172938/2",
+              "summary": ""
+            },
+            {
+              "title": "검역본부에 ‘외래 병해충 역학조사과’를 두자[내 생각은/이원훈]",
+              "url": "https://www.donga.com/news/article/all/20261209/135172936/2",
+              "summary": ""
+            },
+            {
+              "title": "AI 시대, 사람과 통화할 권리[내 생각은/이재호]",
+              "url": "https://www.donga.com/news/article/all/20261209/135172932/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A29",
+          "label": "A29",
+          "edition": "A",
+          "number": 29,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "왕실 의례 치른 외곽에서 교통-물류 거점으로… 철도가 바꾼 청량리[염복규의 경성, 서울의 기원]",
+              "url": "https://www.donga.com/news/article/all/20261209/135172928/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A30",
+          "label": "A30",
+          "edition": "A",
+          "number": 30,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[광화문에서/김선미]‘국가정원’에 매달리는 대한민국 정원 광풍",
+              "url": "https://www.donga.com/news/article/all/20261209/135172977/2",
+              "summary": ""
+            },
+            {
+              "title": "[김도연 칼럼]수능 점수는 무엇을 놓치고 있나?",
+              "url": "https://www.donga.com/news/article/all/20261209/135172975/2",
+              "summary": ""
+            },
+            {
+              "title": "[횡설수설/장원재]‘AI 비서 공해’",
+              "url": "https://www.donga.com/news/article/all/20261209/135172973/2",
+              "summary": ""
+            },
+            {
+              "title": "[고양이 눈]기술적 온기",
+              "url": "https://www.donga.com/news/article/all/20261209/135172970/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A31",
+          "label": "A31",
+          "edition": "A",
+          "number": 31,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[오늘과 내일/신광영]장관 후보 돼서야 드러난 ‘선출 권력’의 민낯",
+              "url": "https://www.donga.com/news/article/all/20261209/135172980/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]국민소득 4.5만 달러… 일자리-내수 위해 서비스업 빗장 풀 때",
+              "url": "https://www.donga.com/news/article/all/20261209/135172985/2",
+              "summary": ""
+            },
+            {
+              "title": "어둠 깊을수록 선명해지는 빛[이은화의 미술시간]〈452〉",
+              "url": "https://www.donga.com/news/article/all/20261209/135172982/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]핵잠-핵연료 협상 1년 넘게 답보… 대미투자와 보조 맞춰야",
+              "url": "https://www.donga.com/news/article/all/20261209/135172989/2",
+              "summary": ""
+            },
+            {
+              "title": "[사설]촉법소년 연령 13세로 하향… ‘사이다’ 처벌로 끝나선 안 된다",
+              "url": "https://www.donga.com/news/article/all/20261209/135172987/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "A32",
+          "label": "A32",
+          "edition": "A",
+          "number": 32,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "1일치 결제하기",
+              "url": "https://www.donga.com",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B1",
+          "label": "B1",
+          "edition": "B",
+          "number": 1,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "韓 성장률 3.2%→3.8%… ADB, 올해 전망치 상향",
+              "url": "https://www.donga.com/news/article/all/20261209/135172059/2",
+              "summary": ""
+            },
+            {
+              "title": "언제, 얼마나, 무엇을 살까… 고심 깊은 증안펀드",
+              "url": "https://www.donga.com/news/article/all/20261209/135172061/2",
+              "summary": ""
+            },
+            {
+              "title": "코인 등 AI 공포 커지자, 앤스로픽 “클로드로 암호 해독 금지”",
+              "url": "https://www.donga.com/news/article/all/20261209/135172048/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B2",
+          "label": "B2",
+          "edition": "B",
+          "number": 2,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "코오롱 27년 공들인 ‘TG-C’, 3번째 도전 나선다",
+              "url": "https://www.donga.com/news/article/all/20261209/135172045/2",
+              "summary": ""
+            },
+            {
+              "title": "“전 세계 AI 투자 빚, 3년간 1조9000억 달러”",
+              "url": "https://www.donga.com/news/article/all/20261209/135172042/2",
+              "summary": ""
+            },
+            {
+              "title": "퇴직연금 수익률 담합의혹… 공정위, 6개 증권사 조사",
+              "url": "https://www.donga.com/news/article/all/20261209/135172037/2",
+              "summary": ""
+            },
+            {
+              "title": "“6G 통신세계 엽니다”",
+              "url": "https://www.donga.com/news/article/all/20261209/135172040/2",
+              "summary": ""
+            },
+            {
+              "title": "관세청, 마약특별단속본부 설치… 33개 공항-항만 검사 체계 강화",
+              "url": "https://www.donga.com/news/article/all/20261209/135172035/2",
+              "summary": ""
+            },
+            {
+              "title": "[단신]강호동 농협중앙회장, 제주서 우박 피해 지원 논의",
+              "url": "https://www.donga.com/news/article/all/20261209/135172033/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B3",
+          "label": "B3",
+          "edition": "B",
+          "number": 3,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[단독]LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
+              "url": "https://www.donga.com/news/article/all/20261209/135172146/2",
+              "summary": ""
+            },
+            {
+              "title": "한화오션, LNG 운반선 10척 3조2000억 수주",
+              "url": "https://www.donga.com/news/article/all/20261209/135172142/2",
+              "summary": ""
+            },
+            {
+              "title": "“AI반도체 칩 고도화 넘어 시스템 통합 역량 키워야”",
+              "url": "https://www.donga.com/news/article/all/20261209/135172144/2",
+              "summary": ""
+            },
+            {
+              "title": "삼성전자, 산업현장 피지컬AI 서비스 실증",
+              "url": "https://www.donga.com/news/article/all/20261209/135172150/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B4",
+          "label": "B4",
+          "edition": "B",
+          "number": 4,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "대출끼고 내집마련… 노도강 집합건물 근저당 57% 늘었다",
+              "url": "https://www.donga.com/news/article/all/20261209/135172167/2",
+              "summary": ""
+            },
+            {
+              "title": "블룸버그 “AI 수요 둔화로 메모리 ‘슈퍼사이클’ 짧아질수도”",
+              "url": "https://www.donga.com/news/article/all/20261209/135172165/2",
+              "summary": ""
+            },
+            {
+              "title": "대한항공-현대로템-HD현대중-NC AI 손잡고… 육해공 무인전력 통합 AI플랫폼 개발 협력",
+              "url": "https://www.donga.com/news/article/all/20261209/135172163/2",
+              "summary": ""
+            },
+            {
+              "title": "슈퍼 엘니뇨에 과일 수급 비상",
+              "url": "https://www.donga.com/news/article/all/20261209/135172154/2",
+              "summary": ""
+            },
+            {
+              "title": "[경제계 인사]오픈AI 한국대표에 정기현씨 外",
+              "url": "https://www.donga.com/news/article/all/20261209/135172160/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B5",
+          "label": "B5",
+          "edition": "B",
+          "number": 5,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "철근 묶는 AI 로봇-차세대 반도체… K산업, 기술로 미래 연다",
+              "url": "https://www.donga.com/news/article/all/20261209/135171147/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B6",
+          "label": "B6",
+          "edition": "B",
+          "number": 6,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "日선 포장… 美선 드라이브스루… K푸드 ‘맞춤형 출점’ 영토 넓힌다",
+              "url": "https://www.donga.com/news/article/all/20261209/135171299/2",
+              "summary": ""
+            },
+            {
+              "title": "“입점 방해” vs “일방 주장”… 무신사-올리브영 충돌",
+              "url": "https://www.donga.com/news/article/all/20261209/135171287/2",
+              "summary": ""
+            },
+            {
+              "title": "중기부, 스타트업 축제 ‘컴업’ 역대 최대규모 개막",
+              "url": "https://www.donga.com/news/article/all/20261209/135171292/2",
+              "summary": ""
+            },
+            {
+              "title": "이마트 트레이더스 의정부점 오픈, 경기 동북부 공략",
+              "url": "https://www.donga.com/news/article/all/20261209/135171285/2",
+              "summary": ""
+            },
+            {
+              "title": "[지표로 보는 경제]12월 10일",
+              "url": "https://www.donga.com/news/article/all/20261209/135171303/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B7",
+          "label": "B7",
+          "edition": "B",
+          "number": 7,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "사투리 알아듣고 말 끊어도 척척… 인간 닮아가는 AI 상담사",
+              "url": "https://www.donga.com/news/article/all/20261209/135171100/2",
+              "summary": ""
+            },
+            {
+              "title": "정비 스트레스 줄여라… 르노코리아, 논스톱AS 운영",
+              "url": "https://www.donga.com/news/article/all/20261209/135171096/2",
+              "summary": ""
+            },
+            {
+              "title": "현대차 넥쏘, 한 번 충전에 1469km 주행 세계기록 세워",
+              "url": "https://www.donga.com/news/article/all/20261209/135171090/2",
+              "summary": ""
+            }
+          ]
+        },
+        {
+          "key": "B8",
+          "label": "B8",
+          "edition": "B",
+          "number": 8,
+          "section": "지면",
+          "articles": [
+            {
+              "title": "[company&]#lgsmileproject… LG, 광화문광장을 미소로 가득 채운다",
+              "url": "https://www.donga.com/news/article/all/20261209/135142602/1",
+              "summary": ""
+            }
+          ]
+        }
+      ],
+      "message": ""
     },
     {
       "id": "mk",
